@@ -2,7 +2,7 @@
 
 Projeto educacional de um agente mentor para estudar segurança de aplicações, revisar código com foco defensivo e praticar a correção de vulnerabilidades em laboratório local.
 
-> **Status:** projeto pronto para uso e execução dos testes. Evidências pessoais de estudo devem ser registradas após a execução.
+> **Status:** laboratório e testes executados em 09/12/2026. Veja o registro em [`evidencias/registro-execucao.md`](evidencias/registro-execucao.md).
 
 ## O que o projeto oferece
 
@@ -41,6 +41,15 @@ O laboratório usa somente um banco SQLite em memória e dados fictícios.
 python3 -m unittest discover -s tests -v
 ```
 
+## Resultado validado
+
+Na execução registrada em 09/12/2026, no Windows com Python 3.15.3:
+
+- a consulta vulnerável retornou 3 registros para a entrada de teste;
+- a consulta parametrizada retornou 0 registros para a entrada maliciosa;
+- a busca legítima parametrizada retornou 1 registro;
+- os 4 testes automatizados foram aprovados.
+
 ## Estrutura
 
 ```text
@@ -52,7 +61,8 @@ python3 -m unittest discover -s tests -v
 │   └── 03-devsecops.md
 ├── evidencias/
 │   ├── README.md
-│   └── modelo-registro.md
+│   ├── modelo-registro.md
+│   └── registro-execucao.md
 ├── examples/
 │   └── sql_injection/
 │       ├── __init__.py

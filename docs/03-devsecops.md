@@ -25,10 +25,10 @@
 
 ## Registro do projeto
 
-Preencha após aplicar as práticas:
+Execução registrada em 09/12/2026:
 
-- Testes executados:
-- Ferramentas utilizadas:
-- Achados:
-- Correções:
-- Pendências:
+- Testes executados: laboratório local de SQL Injection e 4 testes automatizados com `unittest`, todos aprovados.
+- Ferramentas utilizadas: Windows PowerShell e Python 3.15.3.
+- Achados: a consulta montada por concatenação retornou todos os registros fictícios diante da entrada de teste.
+- Correções: a consulta parametrizada bloqueou a entrada maliciosa e manteve a busca legítima funcionando.
+- Pendências: nenhuma para o laboratório; novos temas podem ser adicionados em estudos futuros.
