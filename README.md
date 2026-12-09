@@ -60,7 +60,6 @@ Na execução registrada em 09/12/2026, no Windows com Python 3.15.3:
 │   ├── 02-modelos-de-prompt.md
 │   └── 03-devsecops.md
 ├── evidencias/
-│   ├── README.md
 │   └── registro-execucao.md
 ├── examples/
 │   └── sql_injection/
@@ -73,7 +72,6 @@ Na execução registrada em 09/12/2026, no Windows com Python 3.15.3:
 │       └── SKILL.md
 ├── tests/
 │   └── test_sql_injection.py
-├── SECURITY.md
 └── README.md
 ```
 
@@ -81,6 +79,3 @@ Na execução registrada em 09/12/2026, no Windows com Python 3.15.3:
 
 Vitor Emanuel de Souza
 
-## Licença
-
-MIT. Veja [`LICENSE`](LICENSE).
