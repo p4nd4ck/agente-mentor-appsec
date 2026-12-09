@@ -61,7 +61,6 @@ Na execução registrada em 09/12/2026, no Windows com Python 3.15.3:
 │   └── 03-devsecops.md
 ├── evidencias/
 │   ├── README.md
-│   ├── modelo-registro.md
 │   └── registro-execucao.md
 ├── examples/
 │   └── sql_injection/
